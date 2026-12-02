@@ -30,6 +30,3 @@ for i in reversed_waypoints:
         distance += (pool.get(i)-1)*6
 
 print(distance)
-
-# 5430 too low
-# 5431 too low
